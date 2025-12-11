@@ -28,14 +28,14 @@
             <tbody>
                 @foreach ($categories as $category)
                     <tr class="bg-neutral-primary border-b border-default">
-                        <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
+                        <th scope="row" class="px-6 py-3 font-medium text-heading whitespace-nowrap">
                             {{$category->id}}
                         </th>
-                        <td class="px-6 py-4">
+                        <td class="px-6 py-3">
                             {{$category->name}}
                         </td>
-                        <td class="px-6 py-4">
-                            Laptop
+                        <td class="px-6 py-3" width="10px">
+                            <a href="{{route('admin.categories.edit', $category)}}" class="btn btn-blue text-xs">Editar</a>
                         </td>
                     </tr>
                 @endforeach
