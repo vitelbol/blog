@@ -7,3 +7,6 @@
 .card{
     @apply bg-white px-6 py-8 shadow-lg rounded-lg;
 }
+.btn-red{
+    @apply bg-red-500 text-white hover:bg-red-700;
+}

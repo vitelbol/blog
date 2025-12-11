@@ -35,7 +35,14 @@
                             {{$category->name}}
                         </td>
                         <td class="px-6 py-3" width="10px">
-                            <a href="{{route('admin.categories.edit', $category)}}" class="btn btn-blue text-xs">Editar</a>
+                            <div class="flex space-x-2">
+                                <a href="{{route('admin.categories.edit', $category)}}" class="btn btn-blue text-xs">Editar</a>
+                                <form action="{{route('admin.categories.destroy', $category)}}" method="POST">
+                                    @csrf
+                                    @method('DELETE')
+                                    <button class="btn btn-red">Eliminar</button>
+                                </form>
+                            </div>
                         </td>
                     </tr>
                 @endforeach
